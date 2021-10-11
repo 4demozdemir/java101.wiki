@@ -1,3 +1,1 @@
-Bu patikada java ile birlikte backend'in temellerini sıfırdan ileri seviyeye gelecek şekilde öğreneceksin. Backend yazılım dilleri içinde oldukça önemli yeri olan Java dünyadaki en popüler programlama dillerinden biridir. Bu patikada ayrıca yazılım dünyasının en önemli başlıklarından Object Oriented programlamanın temellerini de öğrenerek yazılım kariyerini oldukça ileri noktaya taşıyacaksın.
-
-Visual Studio Code, Git, Html, Css, Bootstrap, Veri Yapıları ve Algoritmalar, Java, Object Oriented Programming, Nesne Yönelimli Programlama, Sql, Backend Web Projeler
+* Bu patikada*  java ile birlikte backend'in temellerini ,Visual Studio Code, Git, Html, Css, Bootstrap, Veri Yapıları ve Algoritmalar, Java, Object Oriented programlamanın temellerini de öğrenerek yazılım kariyerini ilerletiyoruz.
