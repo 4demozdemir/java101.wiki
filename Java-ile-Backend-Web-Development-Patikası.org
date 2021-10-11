@@ -1,1 +1,1 @@
-* Bu patikada*  java ile birlikte backend'in temellerini ,Visual Studio Code, Git, Html, Css, Bootstrap, Veri Yapıları ve Algoritmalar, Java, Object Oriented programlamanın temellerini de öğrenerek yazılım kariyerini ilerletiyoruz.
+* Bu patikada  java ile birlikte backend'in temellerini ,Visual Studio Code, Git, Html, Css, Bootstrap, Veri Yapıları ve Algoritmalar, Java, Object Oriented programlamanın temellerini de öğrenerek yazılım kariyerini ilerletiyoruz.
